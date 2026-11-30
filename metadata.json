@@ -1,0 +1,6 @@
+{
+  "name": "AgentCloud OS",
+  "description": "Cloud infrastructure console for deploying, orchestrating, observing, and monetizing production AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
